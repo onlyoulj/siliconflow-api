@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "siliconflow-api",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "5e822739-ac00-4774-ad8a-25dfac46437e",
+			"database_name": "siliconflow_db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
